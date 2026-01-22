@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Price List - Album Foto Daniel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+        
+        :root {
+            --primary: #38bdf8;
+            --secondary: #818cf8;
+            --dark: #0f172a;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--dark);
+            color: #f1f5f9;
+            overflow-x: hidden;
+        }
+
+        .bg-glow {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 50% 50%, rgba(56, 189, 248, 0.05) 0%, transparent 50%);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .glass-card {
+            background: rgba(30, 41, 59, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+            box-shadow: 0 20px 40px -15px rgba(56, 189, 248, 0.2);
+            background: rgba(30, 41, 59, 0.6);
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .btn-primary {
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+        }
+
+        /* Container Logo Baru */
+        .logo-wrapper {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 1.5rem;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-circle {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            opacity: 0.2;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.2; }
+            50% { transform: scale(1.1); opacity: 0.1; }
+            100% { transform: scale(1); opacity: 0.2; }
+        }
+
+        .logo-svg {
+            width: 70px;
+            height: 70px;
+            z-index: 10;
+            filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.5));
+        }
+
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .float-anim {
+            animation: floating 3s ease-in-out infinite;
+        }
+
+        .port-img {
+            width: 100%;
+            height: 180px;
+            background: #1e293b;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            background-size: cover;
+            background-position: center;
+            overflow: hidden;
+        }
+
+        .wa-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25d366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.3);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .wa-float:hover {
+            transform: scale(1.1) rotate(10deg);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <div class="bg-glow"></div>
+
+    <!-- Floating WA -->
+    <a href="https://api.whatsapp.com/send?phone=6287897884071&text=Halo%20Album%20Foto%20Daniel,%20saya%20ingin%20tanya%20seputar%20jasa%20Anda." class="wa-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header -->
+    <header class="pt-24 pb-16 px-4 text-center">
+        <!-- Logo Baru Menggunakan SVG -->
+        <div class="logo-wrapper float-anim">
+            <div class="logo-circle"></div>
+            <svg class="logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="45" stroke="url(#paint0_linear)" stroke-width="2"/>
+                <path d="M35 30V70C35 70 45 70 55 70C65 70 75 60 75 50C75 40 65 30 55 30C45 30 35 30 35 30Z" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M35 45H50C55 45 60 48 60 50C60 52 55 55 50 55H35" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                <defs>
+                    <linearGradient id="paint0_linear" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#38bdf8"/>
+                        <stop offset="1" stop-color="#818cf8"/>
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+        
+        <div class="mb-4 inline-block p-2 px-6 rounded-full bg-slate-800/50 border border-slate-700 text-xs font-bold text-blue-400 uppercase tracking-[0.2em]">
+            Professional Creative Studio
+        </div>
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tighter uppercase text-white">
+            ALBUM FOTO <span class="gradient-text">DANIEL</span>
+        </h1>
+        <p class="text-slate-400 max-w-xl mx-auto text-lg leading-relaxed px-4">
+            Menangkap detail di setiap detik, menciptakan cerita dalam setiap bingkai. Berkualitas tinggi, stabil, dan berestetika.
+        </p>
+    </header>
+
+    <!-- Specs Section -->
+    <section class="max-w-5xl mx-auto px-6 mb-24">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="glass-card rounded-3xl p-8 text-center border-b-4 border-b-blue-500/50">
+                <div class="w-16 h-16 bg-blue-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-camera text-3xl text-blue-400"></i>
+                </div>
+                <h4 class="text-xs uppercase tracking-widest text-slate-500 mb-2 font-bold">Kamera Utama</h4>
+                <p class="text-xl font-bold">Canon R50</p>
+            </div>
+            <div class="glass-card rounded-3xl p-8 text-center border-b-4 border-b-indigo-500/50">
+                <div class="w-16 h-16 bg-indigo-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-bolt text-3xl text-indigo-400"></i>
+                </div>
+                <h4 class="text-xs uppercase tracking-widest text-slate-500 mb-2 font-bold">Stabilizer</h4>
+                <p class="text-xl font-bold">DJI Ronin RSC 2</p>
+            </div>
+            <div class="glass-card rounded-3xl p-8 text-center border-b-4 border-b-purple-500/50">
+                <div class="w-16 h-16 bg-purple-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-magic text-3xl text-purple-400"></i>
+                </div>
+                <h4 class="text-xs uppercase tracking-widest text-slate-500 mb-2 font-bold">Post-Pro</h4>
+                <p class="text-xl font-bold">Pro Color Grading</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <main class="max-w-7xl mx-auto px-6 pb-32">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold mb-3 uppercase tracking-tight text-white">Daftar <span class="text-blue-400">Harga</span></h2>
+            <div class="w-24 h-1.5 bg-gradient-to-r from-blue-500 to-indigo-500 mx-auto rounded-full mt-4"></div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="glass-card rounded-[2.5rem] p-8 flex flex-col">
+                <div class="port-img" style="background-image: linear-gradient(to bottom, rgba(15,23,42,0.2), rgba(15,23,42,0.8)), url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&q=80&w=600');">
+                    <span class="bg-blue-500 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-tighter">Photography</span>
+                </div>
+                <h3 class="text-2xl font-bold mb-2 text-white">Jasa Foto</h3>
+                <div class="flex items-baseline gap-1 mb-8">
+                    <span class="text-sm text-slate-400 font-bold">IDR</span>
+                    <span class="text-5xl font-extrabold text-white tracking-tighter">800k</span>
+                </div>
+                <ul class="space-y-4 mb-10 flex-grow text-slate-300">
+                    <li><i class="fas fa-check text-blue-400 mr-2"></i> Unlimited Shoots</li>
+                    <li><i class="fas fa-check text-blue-400 mr-2"></i> Full Edited</li>
+                </ul>
+                <a href="https://wa.me/6287897884071" target="_blank" class="btn-primary py-5 rounded-2xl text-center font-bold uppercase text-sm text-white">Pesan Sekarang</a>
+            </div>
+
+            <div class="glass-card rounded-[2.5rem] p-8 flex flex-col border-indigo-500/20">
+                <div class="port-img" style="background-image: linear-gradient(to bottom, rgba(15,23,42,0.2), rgba(15,23,42,0.8)), url('https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&q=80&w=600');">
+                    <span class="bg-indigo-500 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-tighter">Videography</span>
+                </div>
+                <h3 class="text-2xl font-bold mb-2 text-white">Jasa Video</h3>
+                <div class="flex items-baseline gap-1 mb-8">
+                    <span class="text-sm text-slate-400 font-bold">IDR</span>
+                    <span class="text-5xl font-extrabold text-white tracking-tighter">1 Juta</span>
+                </div>
+                <ul class="space-y-4 mb-10 flex-grow text-slate-300">
+                    <li><i class="fas fa-check text-indigo-400 mr-2"></i> Cinematic Motion</li>
+                    <li><i class="fas fa-check text-indigo-400 mr-2"></i> DJI Ronin RSC 2</li>
+                </ul>
+                <a href="https://wa.me/6287897884071" target="_blank" class="btn-primary py-5 rounded-2xl text-center font-bold uppercase text-sm text-white">Pesan Sekarang</a>
+            </div>
+
+            <div class="glass-card rounded-[2.5rem] p-8 flex flex-col border-2 border-blue-500/40 bg-slate-800/60 shadow-2xl">
+                <div class="port-img" style="background-image: linear-gradient(to bottom, rgba(15,23,42,0.2), rgba(15,23,42,0.8)), url('https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&q=80&w=600');">
+                    <span class="bg-blue-600 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-tighter">Combo Pack</span>
+                </div>
+                <h3 class="text-2xl font-bold mb-2 text-white">Photo & Video</h3>
+                <div class="flex items-baseline gap-1 mb-8">
+                    <span class="text-sm text-slate-400 font-bold">IDR</span>
+                    <span class="text-5xl font-extrabold text-white tracking-tighter">1.5 Juta</span>
+                </div>
+                <ul class="space-y-4 mb-10 flex-grow text-slate-300">
+                    <li class="font-bold text-blue-300"><i class="fas fa-star mr-2"></i> Paket Terlengkap</li>
+                    <li><i class="fas fa-check text-blue-400 mr-2"></i> Free Cinematic Highlight</li>
+                </ul>
+                <a href="https://wa.me/6287897884071" target="_blank" class="btn-primary py-5 rounded-2xl text-center font-bold uppercase text-sm text-white">Ambil Paket Lengkap</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center py-20 border-t border-slate-800/50">
+        <h4 class="text-xl font-bold mb-8 gradient-text uppercase">ALBUM FOTO DANIEL</h4>
+        <div class="flex justify-center gap-8 mb-10">
+            <a href="#" class="w-12 h-12 rounded-full border border-slate-700 flex items-center justify-center text-slate-400 hover:text-blue-400 hover:border-blue-400"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="w-12 h-12 rounded-full border border-slate-700 flex items-center justify-center text-slate-400 hover:text-blue-400 hover:border-blue-400"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p class="text-slate-600 text-[10px] tracking-[0.4em] uppercase font-bold">© 2024 Creative Studio Portfolio</p>
+    </footer>
+
+</body>
+</html>
